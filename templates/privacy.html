@@ -1,0 +1,22 @@
+{% extends "base.html" %}
+{% block title %}Privacy — Sahaay{% endblock %}
+{% block content %}
+  <section class="section">
+    <div class="container">
+      <h1>Privacy & Data</h1>
+      <p class="lead">Sahaay is built with a privacy-first approach. Below is a concise explanation of how we handle data.</p>
+
+      <h3>What we store</h3>
+      <p>We store minimal information required to make the website functional: contact form submissions (name, email, message, preferred language) written to a CSV file on the server for project review. Chat messages are kept in ephemeral session memory and are not persisted permanently by default.</p>
+
+      <h3>Local session memory</h3>
+      <p>The chatbot uses a short-lived session to maintain conversational context during a session. This is stored in server memory keyed by the session id and will be forgotten when the server restarts unless you enable longer-term persistence. You can opt out of name storage when prompted by the assistant.</p>
+
+      <h3>Third-party services</h3>
+      <p>If you integrate external translation or inference services (Hugging Face, cloud APIs), review their privacy policies before sending user content. This demo app assumes local-only processing where possible.</p>
+
+      <h3>Contact / Data requests</h3>
+      <p>To request deletion of saved contact form entries or to ask questions about data handling, contact the site operator (you) via the Contact form. Contact form entries are saved to <code>contacts.csv</code> in the project root.</p>
+    </div>
+  </section>
+{% endblock %}

@@ -1,0 +1,157 @@
+{% extends "base.html" %}
+{% block title %}Sahaay — Your multilingual mental health ally{% endblock %}
+
+{% block content %}
+<section class="hero">
+  <div class="container hero-grid">
+    <div class="hero-left">
+      <h1>Your multilingual mental health ally.</h1>
+      <p class="lead">Compassion-first support designed for India and the world. Built for privacy, accessibility, and scale. Chatbot integration is plug-and-play — now integrated below.</p>
+      <div class="cta-row">
+        <a class="btn primary" href="#assistant">Open Assistant</a>
+        <a class="btn ghost" href="#features">See Features</a>
+      </div>
+      <div class="trust">Inclusive design · Works on low bandwidth · No account required</div>
+    </div>
+
+    <div class="hero-right" aria-hidden="true">
+      <div class="orb orb--1"></div>
+      <div class="orb orb--2"></div>
+
+      <!-- demo card (visual) -->
+      <div class="glass-card demo">
+        <div class="demo__header">
+          <span class="dot"></span><span class="dot"></span><span class="dot"></span>
+          <span class="demo__title">Sahaay Preview</span>
+        </div>
+        <div class="demo__body">
+          <div class="demo__msg demo__msg--user">namaste, i need someone to talk to...</div>
+          <div class="demo__msg demo__msg--bot">मैं यहाँ हूँ। We can switch to Hindi, Hinglish, or your language.</div>
+          <div class="demo__msg demo__msg--bot">You're not alone. Let's take one step at a time.</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="about" class="section">
+  <div class="container">
+    <h2>Purpose-built for real conversations</h2>
+    <p class="section-lead">Sahaay is a multilingual mental health support website with a privacy-first assistant. The interface is distraction-free and accessible.</p>
+    <div class="pill-grid">
+      <span class="pill">Privacy-first</span>
+      <span class="pill">Low-latency</span>
+      <span class="pill">A11y compliant</span>
+      <span class="pill">Mobile-ready</span>
+    </div>
+  </div>
+</section>
+
+<section id="features" class="section">
+  <div class="container">
+    <h2>Product pillars</h2>
+    <div class="cards">
+      <article class="card">
+        <div class="icon">💬</div>
+        <h3>Multilingual by design</h3>
+        <p>English, Hindi, Hinglish supported out of the box.</p>
+      </article>
+      <article class="card">
+        <div class="icon">🧠</div>
+        <h3>Empathetic responses</h3>
+        <p>Calm, culturally aware replies tuned for mental health support.</p>
+      </article>
+      <article class="card">
+        <div class="icon">🔒</div>
+        <h3>Privacy & control</h3>
+        <p>No sign-in required for core functionality. Local-first preferences.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- Assistant slot: this is the actual chatbot container -->
+<section id="assistant" class="section">
+  <div class="container assistant-wrap">
+    <h2>Assistant</h2>
+    <div id="chatbot-wrapper" class="chatbot-wrapper" aria-live="polite">
+      <div id="chatbot" class="chatbot">
+        <div class="chatbot-header">
+          <div>
+            <div class="cb-title">Sahaay</div>
+            <div class="cb-sub">Psychiatrist Bot — empathetic, bilingual</div>
+          </div>
+          <div class="cb-controls">
+            <select id="uiLangSelect" aria-label="Chat language">
+              <option value="en">English</option>
+              <option value="hin">हिन्दी</option>
+              <option value="hinglish">Hinglish</option>
+            </select>
+          </div>
+        </div>
+
+        <div id="chat-history" class="chat-history" role="log" aria-live="polite"></div>
+
+        <div class="chat-input-row">
+          <textarea id="chat-input" placeholder="Type a message..." rows="1"></textarea>
+          <div class="chat-actions">
+            <button id="groundingBtn" class="btn ghost small">Grounding</button>
+            <button id="sendBtn" class="btn primary">Send</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="resources" class="section">
+  <div class="container">
+    <h2>Resources</h2>
+    <div class="cards cards--resources">
+      <article class="card card--resource"><h3>Self-care basics</h3><p>Sleep, grounding, routines.</p></article>
+      <article class="card card--resource"><h3>Study guides</h3><p>Quick primers for exam stress.</p></article>
+      <article class="card card--resource"><h3>Emergency steps</h3><p>If someone is in immediate danger contact emergency services.</p></article>
+    </div>
+  </div>
+</section>
+
+<section id="faq" class="section">
+  <div class="container">
+    <h2>FAQ</h2>
+    <div class="faq">
+      <details><summary>Is my data private?</summary><p>Yes — minimal storage and local preferences.</p></details>
+      <details><summary>Will the assistant replace therapists?</summary><p>No — it supplements care, not replaces.</p></details>
+      <details><summary>Does it work offline?</summary><p>Static pages load offline, live chat requires network.</p></details>
+    </div>
+  </div>
+</section>
+
+<section id="contact" class="section">
+  <div class="container">
+    <h2>Contact</h2>
+    <form id="contactForm" class="contact-form" novalidate>
+      <div class="row">
+        <label> Name <input id="cf_name" name="name" required></label>
+        <label> Email <input id="cf_email" type="email" name="email" required></label>
+      </div>
+      <label> Your message <textarea id="cf_message" name="message" rows="6" required></textarea></label>
+
+      <div class="row">
+        <label> Preferred language
+          <select id="cf_pref">
+            <option value="en">English</option>
+            <option value="hin">हिन्दी</option>
+            <option value="hinglish">Hinglish</option>
+          </select>
+        </label>
+        <label class="checkbox"><input id="cf_consent" type="checkbox" required> I agree to the terms.</label>
+      </div>
+
+      <div class="form-row">
+        <button type="submit" class="btn primary">Send</button>
+        <p id="formMsg" class="form-msg" aria-live="polite"></p>
+      </div>
+    </form>
+  </div>
+</section>
+{% endblock %}

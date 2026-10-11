@@ -1,0 +1,15 @@
+<!--?xml version="1.0" encoding="utf-8"?-->
+<svg width="512" height="512" viewBox="0 0 512 512" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Sahaay logo">
+  <defs>
+    <linearGradient id="g" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#6f5bff"></stop>
+      <stop offset="1" stop-color="#1fd0b3"></stop>
+    </linearGradient>
+  </defs>
+  <rect rx="48" width="512" height="512" fill="url(#g)"></rect>
+  <g transform="translate(96,96)" fill="#fff" opacity="0.95">
+    <path d="M160 16c-79 0-144 64-144 144s64 144 144 144 144-64 144-144S239 16 160 16zm0 40c57 0 104 47 104 104s-47 104-104 104S56 217 56 160 103 56 160 56z" opacity="0.95"></path>
+    <path d="M160 88c-39 0-72 33-72 72 0 39 33 72 72 72s72-33 72-72-33-72-72-72zm0 22a50 50 0 110 100 50 50 0 010-100z" fill="#021018"></path>
+    <path d="M160 66v36l28-8z" fill="#021018" transform="rotate(20 160 160)"></path>
+  </g>
+</svg>

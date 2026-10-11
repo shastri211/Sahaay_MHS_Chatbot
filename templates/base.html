@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>{% block title %}Sahaay — Multilingual Mental Health{% endblock %}</title>
+  <meta name="description" content="Sahaay — compassionate multilingual mental health support."/>
+  <link rel="stylesheet" href="{{ url_for('static', filename='styles.css') }}">
+  <script defer src="{{ url_for('static', filename='app.js') }}"></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-grid">
+      <a class="brand" href="/">
+        <img src="{{ url_for('static', filename='img/logo.svg') }}" alt="Sahaay logo" class="brand-img"/>
+        <div>
+          <div class="brand-name">Sahaay</div>
+          <div class="brand-sub">Psychiatrist Bot — empathic, bilingual support</div>
+        </div>
+      </a>
+      <nav class="nav">
+        <a href="#about">About</a>
+        <a href="#features">Features</a>
+        <a href="#resources">Resources</a>
+        <a href="#faq">FAQ</a>
+        <a href="#contact" class="btn ghost">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    {% block content %}{% endblock %}
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <div class="brand brand--footer">
+          <img src="{{ url_for('static', filename='img/logo.svg') }}" alt="logo" style="width:28px;height:28px;vertical-align:middle;margin-right:10px;">
+          <span class="brand-name">Sahaay</span>
+        </div>
+        <p class="small">Inclusive mental health support. Made with care.</p>
+      </div>
+
+      <nav class="footer-nav" aria-label="Footer">
+        <a href="#about">About</a>
+        <a href="#features">Features</a>
+        <a href="#resources">Resources</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+
+      <div class="footer-cta">
+        <a href="#assistant" class="btn ghost">See chatbot slot</a>
+        <button id="installPWA" class="btn small">Install app</button>
+      </div>
+    </div>
+
+    <div class="container legal small">
+      <span>© {{ year if year else '' }} Sahaay</span>
+      <a href="{{ url_for('privacy') }}" class="link">Privacy</a>
+    </div>
+  </footer>
+  <div id="toast" class="toast" aria-live="polite" role="status"></div>
+</body>
+</html>
