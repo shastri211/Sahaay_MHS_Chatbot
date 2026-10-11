@@ -169,6 +169,8 @@ Shows an "Install App" button automatically if compatible.
 
 Sahaay started from the open-source [Rogendo/Mental-health-Chatbot](https://github.com/Rogendo/Mental-health-Chatbot) by Peter Rogendo (Flask + intent-classifier chatbot). The original project has no license, so all credit for that foundation belongs to the original author. The conversation engine, bilingual (English/Hindi/Hinglish) emotion and crisis handling, web UI, PWA support, contact flow and training scripts in this repository were written or substantially reworked for Sahaay.
 
+Originally built in November 2025; the repository history was reorganised in October 2026.
+
 ## 📄 License
 
 This project is for academic and personal use.
