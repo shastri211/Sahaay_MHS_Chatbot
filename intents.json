@@ -1,0 +1,146 @@
+{
+  "intents": [
+    {
+      "tag": "greeting",
+      "patterns": ["hi", "hello", "hey","hy", "hii", "hye", "yo", "sup",
+ "hey there", "is anyone there", "namaste", "namaskar", "salam", "bonjour", "hola", "guten tag", "good morning", "good afternoon", "good evening"],
+      "responses": [
+        "Hi. How are you feeling right now?",
+        "Hello. What’s on your mind today?",
+        "I’m here with you. Tell me how you’ve been feeling."
+      ]
+    },
+    {
+      "tag": "goodbye",
+      "patterns": ["bye", "goodbye", "see you", "talk later", "ok bye", "thanks bye"],
+      "responses": [
+        "Take care. If you want to talk again, I’m here.",
+        "Wishing you a calm rest of the day. Reach out anytime."
+      ]
+    },
+    {
+      "tag": "thanks",
+      "patterns": ["thanks", "thank you", "appreciate it", "shukriya", "dhanyavaad"],
+      "responses": ["You’re welcome.", "Glad I could help.", "Any time."]
+    },
+    {
+      "tag": "not_ready",
+      "patterns": ["i don't want to talk", "not now", "leave me", "chhod do", "baad mein"],
+      "responses": [
+        "That’s okay. We can pause. If you’d like, we can try some grounding or breathing when you’re ready.",
+        "No pressure. I’ll be here whenever you want to talk."
+      ]
+    },
+    {
+      "tag": "sad_lonely",
+      "patterns": [
+        "i am sad", "i feel sad", "i feel down", "i am feeling lonely", "i feel lonely",
+        "mujhe akela lag raha hai", "main udaas hoon", "akela mehsoos kar rahi/raha hoon",
+        "i feel like i have no one", "I am not feeling good",
+    "I'm feeling bad",
+    "I don't feel okay",
+    "Not okay",
+    "Not fine",
+    "I'm not good",
+    "I'm not okay"
+      ],
+      "responses": [
+        "I’m really sorry you’re feeling this way. What’s been weighing on you most?",
+        "That sounds heavy. When did you start feeling like this?",
+        "You’re not alone here. Would you like to share what triggered it today?"
+      ]
+    },
+    {
+      "tag": "anxious",
+      "patterns": [
+        "i feel anxious", "i have anxiety", "i’m worried", "ghabrahat ho rahi hai",
+        "bechaini ho rahi hai", "i'm panicking"
+      ],
+      "responses": [
+        "Anxiety can feel intense. What thoughts are looping right now?",
+        "Let’s slow it down: look around and name 3 things you can see, 3 sounds you hear, then move 3 parts of your body.",
+        "Would a quick breathing exercise help? Inhale 4, hold 4, exhale 6—repeat a few times."
+      ]
+    },
+    {
+      "tag": "stressed",
+      "patterns": ["i am stressed", "i feel stressed", "burned out", "pressure", "tension", "stress ho raha hai"],
+      "responses": [
+        "Stress piles up fast. What’s the biggest source today?",
+        "Let’s unpack it. What’s one thing you can postpone or delegate?",
+        "A short break can help reset. Have you had water and a few deep breaths?"
+      ]
+    },
+    {
+      "tag": "study_exam",
+      "patterns": [
+        "exams are near", "exam stress", "i will fail", "i am afraid i will fail",
+        "padhai ka stress", "pariksha ka darr"
+      ],
+      "responses": [
+        "Exam stress is real. What topic feels most uncertain right now?",
+        "Let’s plan one small win for today—30 focused minutes on a single topic, then a short break.",
+        "Perfection isn’t required. Progress is. What’s the next tiny step you can take?"
+      ]
+    },
+    {
+      "tag": "happy_ok",
+      "patterns": ["i am happy", "i feel good", "i'm okay", "i'm fine", "theek hoon", "sab theek"],
+      "responses": [
+        "Love to hear that. What helped you feel this way today?",
+        "That’s good news. Anything in particular that lifted your mood?"
+      ]
+    },
+    {
+      "tag": "info_depression",
+      "patterns": ["what is depression", "define depression", "depression kya hota hai"],
+      "responses": [
+        "Depression is a treatable health condition involving persistent low mood or loss of interest, often with changes in sleep, energy, or appetite. If it lasts more than two weeks or affects daily life, talking to a professional can help."
+      ]
+    },
+    {
+      "tag": "coping_tips",
+      "patterns": ["how do i feel better", "how to cope", "tips for sadness", "self help"],
+      "responses": [
+        "Start small: sleep routine, food, hydration, sunlight, and a 10-minute walk. Pair that with one supportive conversation if you can.",
+        "Journaling one page about what you feel and what you need can reduce the load. Want a quick template?"
+      ]
+    },
+    {
+      "tag": "crisis",
+      "patterns": [
+        "i want to die", "i want to kill myself", "i will kill myself", "i'm going to end my life",
+        "suicide", "marna chahti/chahta hoon"
+      ],
+      "responses": [
+        "I’m really sorry you’re hurting. Your safety matters. If you feel at immediate risk, please contact your local emergency number (e.g., 112 in India) or reach out to someone you trust right now. I can stay with you here while you get help."
+      ]
+    },
+    {
+  "tag": "dont_know",
+  "patterns": ["i don't know", "idk", "not sure", "pata nahi", "mujhe nahi pata"],
+  "responses": [
+    "That’s okay. Want to try exploring it together—what changed recently: routine, relationships, workload, or health?",
+    "No worries. Would it help if I ask a few gentle questions about sleep, stress, and support?"
+  ]
+},
+{
+  "tag": "acknowledge_small",
+  "patterns": ["ok", "okay", "k", "hmm", "hmmm", "haan", "theek", "achha"],
+  "responses": [
+    "Got it. What feels like the next tiny step you can take right now?",
+    "Noted. Would you like a quick grounding exercise or to keep talking about it?"
+  ]
+},
+
+{
+      "tag": "fallback",
+      "patterns": [""],
+      "responses": [
+        "I might have missed something. Could you tell me a bit more?",
+        "I’m listening—can you share a few more details so I can help better?"
+      ]
+    }
+  ]
+}
+

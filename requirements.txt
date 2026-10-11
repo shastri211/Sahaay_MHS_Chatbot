@@ -1,0 +1,7 @@
+Flask==3.0.0
+flask-cors
+python-dotenv
+requests
+langdetect
+spacy
+spacy-langdetect
